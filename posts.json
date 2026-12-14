@@ -1,11 +1,5 @@
 {
-	"announcements": [
-						{
-							"title": "",
-							"subtitle": "",
-							"description": ""
-						}
-					],
+	"announcements": [],
 	"posts": [
 		{
 			"title": "9th Annual Ornaments & Cocoa: A Hacksburg Tradition",
