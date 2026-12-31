@@ -1,11 +1,5 @@
 {
-	"announcements": [
-						{
-							"title": "Virtual Meeting Tonight!",
-							"subtitle": "Tuesday, December 29, 2026",
-							"description": "Due to inclement weather, our open meeting tonight will be held virtually only. Please feel free to join us online at 7:30 using our virtual meeting link below. We hope everyone is staying warm and safe, and we look forward to seeing everyone again in person in the new year!"
-						}
-					],
+	"announcements": [],
 	"posts": [
 		{
 			"title": "9th Annual Ornaments & Cocoa: A Hacksburg Tradition",
